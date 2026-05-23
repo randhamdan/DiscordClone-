@@ -1,0 +1,109 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #313638;
+  color: white;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  background-color: #f0f2f6;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.channel-btn {
+  display: block;
+  width: 100%;
+  background: transparent;
+  color: #b5bac1;
+  border: none;
+  padding: 12px;
+  text-align: left;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.channel-btn:hover,
+.channel-btn.active {
+  background-color: #404249;
+  color: rgb(250, 246, 246);
+}
+
+.chat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #313338;
+}
+
+.chat-header {
+  padding: 18px 24px;
+  border-bottom: 1px solid #1e1f22;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.messages {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+  
+}
+
+.message {
+  margin-bottom: 16px;
+}
+
+.message strong {
+  color: #f2f3f5;
+}
+
+.message span {
+  color: #dbdee1;
+}
+
+.message-form {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+  background-color: #313338;
+}
+
+.message-form input {
+  flex: 1;
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  background-color: #383a40;
+  color: white;
+  font-size: 15px;
+}
+
+.message-form button {
+  padding: 14px 22px;
+  border: none;
+  border-radius: 8px;
+  background-color: #5865f2;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.message-form button:hover {
+  background-color: #4752c4;
+}
